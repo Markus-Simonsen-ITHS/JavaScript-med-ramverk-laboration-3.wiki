@@ -1,0 +1,2 @@
+- Alla commits på engelska
+- I komponenter ska ordningen vara script, template, style.
