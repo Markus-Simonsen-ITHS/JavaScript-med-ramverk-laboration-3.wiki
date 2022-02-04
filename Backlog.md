@@ -18,6 +18,8 @@ Som en användare vill jag kunna sätta upp varningar så att jag kan lösa prob
 
 Som en användare vill jag göra en budget för att statigisera min ekonomi.
 
+Som en användare vill jag kunna logga in för att kunna synca min data mellan enheter.
+
 # Sprint 2
 
 Som en användare vill jag kunna se spartips så att jag blir bättre på att hantera min ekonomi.
