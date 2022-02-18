@@ -23,3 +23,14 @@ Som en användare vill jag kunna logga in för att kunna synca min data mellan e
 # Sprint 2
 
 Som en användare vill jag kunna se spartips så att jag blir bättre på att hantera min ekonomi.
+
+Som en användare vill jag kunna se de tillaga utgiftersna direct så att jag inte behöver ladda om sidan.
+
+Som en användare vill jag kunna ta bort utgifter och inkomsters så att jag kan lösa eventuela fel jag gör.
+
+Som en användare vill jag kunna ändra ordningen på budgetar så att de viktigaste är lättast att hitta.
+
+Som en användare vill jag kunna kategorisera mina utgifter, inkomster och skulder så att jag lättare håller koll på dem.
+
+Som en avvändare vill jag kunna ändra tema så att sidan ser mer ut som jag själv vill.
+
